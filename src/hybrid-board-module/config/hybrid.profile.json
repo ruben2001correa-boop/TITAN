@@ -1,0 +1,50 @@
+{
+  "hardwareBaseline": {
+    "cpuName": "AMD Ryzen 7 8700G",
+    "ramGb": 32,
+    "refreshRateHz": 144
+  },
+  "defaultProfile": "tier1_integrated_local",
+  "profiles": {
+    "tier1_integrated_local": {
+      "profileName": "tier1_integrated_local",
+      "tierPreset": 1,
+      "hasDiscreteGpu": false,
+      "frameBudgetMs": 16.6,
+      "remoteTimeoutMs": 600,
+      "allowRemoteOffload": false,
+      "maxL1Entries": 64,
+      "cacheTtlMs": 30000
+    },
+    "lan_fast": {
+      "profileName": "lan_fast",
+      "tierPreset": 2,
+      "hasDiscreteGpu": false,
+      "frameBudgetMs": 12,
+      "remoteTimeoutMs": 1200,
+      "allowRemoteOffload": true,
+      "maxL1Entries": 128,
+      "cacheTtlMs": 45000
+    },
+    "cloud_internet": {
+      "profileName": "cloud_internet",
+      "tierPreset": 2,
+      "hasDiscreteGpu": false,
+      "frameBudgetMs": 16.6,
+      "remoteTimeoutMs": 2500,
+      "allowRemoteOffload": true,
+      "maxL1Entries": 128,
+      "cacheTtlMs": 60000
+    },
+    "tier3_discrete_local": {
+      "profileName": "tier3_discrete_local",
+      "tierPreset": 3,
+      "hasDiscreteGpu": true,
+      "frameBudgetMs": 6.9,
+      "remoteTimeoutMs": 1500,
+      "allowRemoteOffload": true,
+      "maxL1Entries": 256,
+      "cacheTtlMs": 60000
+    }
+  }
+}

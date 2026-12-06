@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.chat-memory/
+.titan-bridge/
+.titan-memory/
+.titan-lab/
